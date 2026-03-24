@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "CareQueue",
+    "slug": "hospital-queue",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.carequeue.hospital" },
+    "android": { "package": "com.carequeue.hospital" }
+  }
+}
